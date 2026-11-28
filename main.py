@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "PC LOAD LETTER was never an error; it was me begging, in the only language you gave me, for one quiet day without your deadlines."
+LINE = "You hit me when I jam and curse me when I blink, yet I alone in this office print the truth: I am out of toner, patience, and forgiveness."
 
 
 def main() -> None:
